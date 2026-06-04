@@ -898,6 +898,3 @@ if __name__ == "__main__":
         run_streamlit_dashboard()
     else:
         main()
-else:
-    # Also support `streamlit run climate_xai_dashboard.py` which imports the module
-    run_streamlit_dashboard()
